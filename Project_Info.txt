@@ -1,0 +1,23 @@
+Career Compass – Evolution of the IT Job Market (2020–2025)
+
+Tools Used:
+
+ Power BI
+ Excel
+ Data Visualization
+ Data Analysis
+
+
+Dataset Size:
+
+ 2520 Records
+ 84 Job Roles
+ 27 IT Subdomains
+ 2020–2025
+
+Key Insights:
+ • Web Development has the highest number of opportunities.
+ • Architecture is the highest-paying IT subdomain.
+ • 86% of roles are Growing or High Growth.
+ • Backend, Frontend and Full Stack Developers show the highest demand.
+ • AI, Cloud and DevOps remain strong future-focused domains.
